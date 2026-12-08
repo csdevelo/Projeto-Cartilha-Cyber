@@ -1,0 +1,482 @@
+:root {
+    --azul-ceu: #4CC9F0;
+    --azul-escuro: #3A0CA3;
+    --amarelo-sol: #FFD166;
+    --verde-menta: #06D6A0;
+    --coral: #FF6B6B;
+    --fundo-claro: #FFFDF7;
+    --texto: #2B2D42;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background-color: var(--fundo-claro);
+    color: var(--texto);
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+    font-family: 'Fredoka', sans-serif;
+    color: var(--azul-escuro);
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Cabeçalho com Animação de Mar e Barquinho */
+header {
+    background-color: #ffffff;
+    padding-top: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    overflow: hidden;
+    /* Evita barra de rolagem horizontal */
+}
+
+.nav-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 12px;
+}
+
+.logo {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--azul-escuro);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo span {
+    color: var(--coral);
+}
+
+.btn-nav {
+    background-color: var(--verde-menta);
+    color: #fff;
+    padding: 10px 22px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: transform 0.2s;
+}
+
+.btn-nav:hover {
+    transform: scale(1.05);
+}
+
+
+
+
+/* Rolagem suave ao clicar nos links do menu */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 115px;
+    /* Evita que o cabeçalho fixo cubra o título da seção */
+}
+
+header {
+    background-color: #ffffff;
+    padding-top: 14px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    overflow: hidden;
+}
+
+.nav-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 12px;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1.55rem;
+    font-weight: 700;
+    color: var(--azul-escuro);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo span {
+    color: var(--coral);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.nav-link-text {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: var(--azul-escuro);
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 50px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.nav-link-text:hover {
+    background-color: #E0F7FA;
+    color: #0284C7;
+}
+
+.btn-nav {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 0.95rem;
+    padding: 9px 18px;
+    border-radius: 50px;
+    text-decoration: none;
+    color: #ffffff;
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.btn-nav:hover {
+    transform: translateY(-2px);
+}
+
+.btn-nav.checklist {
+    background-color: var(--azul-ceu);
+    color: var(--azul-escuro);
+    font-weight: 700;
+}
+
+.btn-nav.kids {
+    background-color: var(--verde-menta);
+}
+
+.btn-nav.por-idade {
+    background-color: var(--amarelo-sol);
+}
+
+.btn-nav.game {
+    background-color: var(--coral);
+}
+
+@media (max-width: 768px) {
+    html {
+        scroll-padding-top: 145px;
+    }
+
+    .nav-flex {
+        justify-content: center;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 6px;
+    }
+
+    .nav-link-text {
+        font-size: 0.85rem;
+        padding: 6px 10px;
+    }
+
+    .btn-nav {
+        font-size: 0.85rem;
+        padding: 7px 14px;
+    }
+}
+
+/* Pista de Navegação do Barquinho no Header */
+.sea-track {
+    position: relative;
+    width: 100%;
+    height: 36px;
+    background: linear-gradient(to bottom, transparent 65%, var(--azul-ceu) 65%);
+    border-bottom: 4px solid #3AAED8;
+}
+
+.sailing-boat {
+    position: absolute;
+    bottom: 4px;
+    width: 48px;
+    height: 42px;
+    /* Combina a travessia horizontal com o balanço das ondas */
+    animation:
+        sailAcross 24s linear infinite,
+        bobbingWaves 2.2s ease-in-out infinite;
+}
+
+@keyframes sailAcross {
+    0% {
+        left: -60px;
+    }
+
+    100% {
+        left: 105%;
+    }
+}
+
+@keyframes bobbingWaves {
+
+    0%,
+    100% {
+        transform: translateY(0px) rotate(-4deg);
+    }
+
+    50% {
+        transform: translateY(-4px) rotate(5deg);
+    }
+}
+
+/* Faz cada section preencher a tela descontando a altura do header */
+section {
+    min-height: calc(100vh - 115px);
+    /* Ajuste 115px se o seu header for maior ou menor */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* Centraliza o conteúdo verticalmente na tela */
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+/* Ajuste para telas de celular (onde o header quebra linha e fica mais alto) */
+@media (max-width: 768px) {
+    section {
+        min-height: auto;
+        /* No celular, evita espaços vazios excessivos se o conteúdo for longo */
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(135deg, #E0F7FA 0%, #FFF3E0 100%);
+    padding: 10px 0;
+    border-bot1tom-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+    text-align: center;
+}
+
+.badge {
+    display: inline-block;
+    background-color: var(--amarelo-sol);
+    color: var(--azul-escuro);
+    padding: 6px 18px;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 2.8rem;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    max-width: 650px;
+    margin: 0 auto 30px;
+    color: #4A4E69;
+}
+
+.btn-primary {
+    display: inline-block;
+    background-color: var(--coral);
+    color: white;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1.2rem;
+    padding: 16px 36px;
+    border-radius: 50px;
+    text-decoration: none;
+    box-shadow: 0 6px 0 #D94E4E;
+    transition: all 0.2s;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 0 #D94E4E;
+}
+
+
+
+
+/* Seção Faixas Etárias (0 a 8 anos) */
+.section {
+    padding: 70px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+}
+
+.section-subtitle {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 50px;
+    font-size: 1.1rem;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 25px;
+    padding: 30px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+    border-top: 8px solid var(--azul-ceu);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card.amarelo {
+    border-top-color: var(--amarelo-sol);
+}
+
+.card.verde {
+    border-top-color: var(--verde-menta);
+}
+
+.card.coral {
+    border-top-color: var(--coral);
+}
+
+.card-icon {
+    font-size: 2.8rem;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+}
+
+/* Espaço da Criança (Lúdico) */
+.kids-zone {
+    background-color: var(--azul-escuro);
+    color: white;
+    border-radius: 40px;
+    padding: 60px 40px;
+    margin: 40px auto;
+    width: 75vw;
+}
+
+.kids-zone h2 {
+    color: var(--amarelo-sol);
+    text-align: center;
+    font-size: 2.3rem;
+    margin-bottom: 10px;
+}
+
+.kids-zone>p {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 1.1rem;
+}
+
+.rules-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.rule-box {
+    background: rgba(255, 255, 255, 0.12);
+    border: 2px dashed var(--azul-ceu);
+    border-radius: 20px;
+    padding: 25px;
+    text-align: center;
+}
+
+.rule-box span {
+    font-size: 2.5rem;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.rule-box h4 {
+    font-family: 'Fredoka', sans-serif;
+    color: var(--verde-menta);
+    font-size: 1.2rem;
+    margin-bottom: 8px;
+}
+
+/* Seção Escolas e Campanhas */
+.school-banner {
+    background-color: #FFF3CD;
+    border: 3px solid var(--amarelo-sol);
+    border-radius: 30px;
+    padding: 40px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.school-banner h3 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+/* Rodapé */
+footer {
+    background-color: #2B2D42;
+    color: #EDF2F4;
+    text-align: center;
+    padding: 4px 6px;
+    margin-top: 10px;
+}
+
+footer p {
+    font-size: 0.95rem;
+    opacity: 0.85;
+    max-width: 700px;
+    margin: 10px auto;
+}
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .kids-zone {
+        padding: 40px 20px;
+    }
+}

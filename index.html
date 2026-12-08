@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Pequenos Navegantes — Conscientização em Cibersegurança Infantil</title>
+    <!-- Fontes amigáveis e arredondadas do Google Fonts -->
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style_jogo-pode-nao-pode.css">
+
+    <script src="https://tailwindcss.com"></script>
+</head>
+
+<body>
+<!-- Cabeçalho com Barquinho Navegante -->
+<header>
+    <div class="container nav-flex">
+        <!-- Logo -->
+        <a href="#" class="logo">⛵ Pequenos<span>Navegantes</span></a>
+
+        <!-- Menu Completo Conectado às Seções -->
+        <nav class="nav-links" aria-label="Navegação Principal">
+            <a href="#guia-pais" class="btn-nav por-idade">Por Idade</a>
+            <a href="#espaco-crianca" class="btn-nav kids">🦸‍♂️ Regrinhas</a>
+            <a href="#checklist-pais" class="btn-nav checklist">🛠️ Checklist Pais</a>
+            <a href="#jogo-pode-nao-pode" class="btn-nav game">🎮 Joguinho</a>
+            <a href="#escolas" class="btn-nav escolas   ">Escolas</a>
+        </nav>
+    </div>
+
+    <!-- Pista do Barquinho Navegante -->
+    <div class="sea-track" aria-hidden="true">
+        <div class="sailing-boat">
+            <svg viewBox="0 0 100 85" xmlns="http://w3.org">
+                <rect x="47" y="10" width="5" height="48" rx="2" fill="#8D5524"/>
+                <polygon points="52,10 72,16 52,22" fill="#FF6B6B"/>
+                <path d="M52 24 L86 52 L52 52 Z" fill="#FFD166"/>
+                <path d="M45 28 L18 52 L45 52 Z" fill="#06D6A0"/>
+                <path d="M10 55 L90 55 L76 76 L24 76 Z" fill="#FF6B6B"/>
+                <path d="M15 62 L85 62 L82 67 L18 67 Z" fill="#FFFFFF"/>
+                <circle cx="35" cy="71" r="2.5" fill="#3A0CA3"/>
+                <circle cx="50" cy="71" r="2.5" fill="#3A0CA3"/>
+                <circle cx="65" cy="71" r="2.5" fill="#3A0CA3"/>
+            </svg>
+        </div>
+    </div>
+</header>
+
+
+    <!-- Dobra Principal -->
+    <section class="hero">
+        <div class="container">
+            <span class="badge">🛡️ Conscientização em Cibersegurança Infantil</span>
+            <h1>Ensinando os pequenos a explorar a internet e <span>Navegar</span> com segurança e alegria!</h1>
+            <p>Um projeto feito para ajudar famílias a criar hábitos digitais saudáveis em casa, preparando o caminho desde os primeiros passos.</p>
+            <a href="#guia-pais" class="btn-primary">Começar a Aventura Segura</a>
+        </div>
+    </section>
+
+    <!-- Guia por Idade (0 a 8 anos) -->
+    <section class="section" id="guia-pais">
+        <div class="container">
+            <h2 class="section-title">Cada fase pede um cuidado especial</h2>
+            <p class="section-subtitle">Na primeira infância, a tecnologia deve ser sempre acompanhada de perto pelos adultos.</p>
+
+            <div class="cards-grid">
+                <div class="card amarelo">
+                    <span class="card-icon">🧸</span>
+                    <h3>0 a 2 anos: Zero Telas</h3>
+                    <p>Segundo pediatras, nesta fase o melhor mundo é o real! Priorize brincadeiras, músicas e olho no olho, evitando telas (exceto videochamadas com familiares).</p>
+                </div>
+
+                <div class="card verde">
+                    <span class="card-icon">🎨</span>
+                    <h3>3 a 5 anos: Sempre Juntos</h3>
+                    <p>Use aplicativos infantis offline ou vídeos selecionados previamente. Ative o controle parental e assista junto para conversar sobre o que aparece na tela.</p>
+                </div>
+
+                <div class="card coral">
+                    <span class="card-icon">🧩</span>
+                    <h3>6 a 8 anos: Primeiros Combinados</h3>
+                    <p>Hora de ensinar sobre senhas, não clicar em anúncios coloridos e nunca conversar com estranhos em joguinhos online.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Espaço Lúdico para Ler com a Criança -->
+    <section class="container" id="espaco-crianca">
+        <div class="kids-zone">
+            <h2>🦸‍♂️ Missão Super Protetor Digital</h2>
+            <p>Leia estas 4 regrinhas mágicas junto com seu filho(a)!</p>
+
+            <div class="rules-grid">
+                <div class="rule-box">
+                    <span>🛑</span>
+                    <h4>Botão de Pausa</h4>
+                    <p>Apareceu algo estranho, assustador ou barulhento? Não clique! Chame um adulto na hora.</p>
+                </div>
+                <div class="rule-box">
+                    <span>🤐</span>
+                    <h4>Segredo de Herói</h4>
+                    <p>Seu nome completo, escola e onde você mora são segredos. Nunca conte na internet.</p>
+                </div>
+                <div class="rule-box">
+                    <span>⏰</span>
+                    <h4>Hora de Brincar Fora</h4>
+                    <p>Quando o alarme tocar, é hora de guardar a tela e ir correr, desenhar ou ler um livro.</p>
+                </div>
+                <div class="rule-box">
+                    <span>💛</span>
+                    <h4>Coração Gentil</h4>
+                    <p>Nos jogos e vídeos, tratamos todo mundo com respeito, igualzinho em casa e na escola.</p>
+                </div>
+            </div>
+    </section>
+
+<!-- Section: Checklist Prático para os Pais (Tailwind CSS) -->
+<section class="container" id="checklist-pais" class="max-w-6xl mx-auto px-5 my-12">
+    <div class="bg-sky-50 border-4 border-sky-200 rounded-[40px] p-8 md:p-14 shadow-sm">
+        
+        <!-- Título e Subtítulo -->
+        <div class="text-center max-w-2xl mx-auto mb-8">
+            <h2 class="text-4xl md:text-5xl font-extrabold text-indigo-950 mb-3">
+                🛠️ Checklist Prático para os Pais
+            </h2>
+            <p class="text-slate-600 text-lg">
+                Antes de entregar o celular ou tablet para a criança, marque os passos abaixo para deixar o aparelho seguro:
+            </p>
+        </div>
+
+        <!-- Barra de Progresso -->
+        <div class="max-w-xl mx-auto mb-10 text-center">
+            <p id="progressText" class="font-bold text-indigo-950 text-base md:text-lg mb-2">
+                0 de 6 configurações concluídas (0%)
+            </p>
+            <div class="w-full h-5 bg-sky-200/80 rounded-full overflow-hidden shadow-inner">
+                <div 
+                    id="progressFill" 
+                    class="h-full w-0 bg-gradient-to-r from-sky-400 to-emerald-400 rounded-full transition-all duration-300 ease-out"
+                ></div>
+            </div>
+        </div>
+
+        <!-- Grid de Itens do Checklist -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+            
+            <!-- Item 1 -->
+            <label class="check-card group cursor-pointer bg-white rounded-3xl p-5 flex items-center gap-3 border-2 border-transparent hover:border-sky-300 shadow-sm transition-all duration-200 hover:-translate-y-1 select-none has-[:checked]:bg-emerald-50 has-[:checked]:border-emerald-400">
+                <input type="checkbox" class="parent-check peer mt-1 w-6 h-6 rounded-lg accent-emerald-500 cursor-pointer shrink-0">
+                <div>
+                    <h3 class="font-bold text-lg text-indigo-950 group-has-[:checked]:line-through group-has-[:checked]:text-emerald-700 transition-colors">
+                        1. Criar perfil infantil
+                    </h3>
+                    <p class="text-sm text-slate-600 mt-1 leading-relaxed">
+                        Evite entregar o aparelho desbloqueado na sua conta pessoal. Crie um espaço exclusivo para a criança.
+                    </p>
+                    <span class="inline-block mt-3 bg-sky-100 text-sky-800 text-xs font-bold px-3 py-1 rounded-full">
+                        Android: Family Link | iOS: Acesso Guiado
+                    </span>
+                </div>
+            </label>
+
+            <!-- Item 2 -->
+            <label class="check-card group cursor-pointer bg-white rounded-3xl p-5 flex items-start gap-4 border-2 border-transparent hover:border-sky-300 shadow-sm transition-all duration-200 hover:-translate-y-1 select-none has-[:checked]:bg-emerald-50 has-[:checked]:border-emerald-400">
+                <input type="checkbox" class="parent-check peer mt-1 w-6 h-6 rounded-lg accent-emerald-500 cursor-pointer shrink-0">
+                <div>
+                    <h3 class="font-bold text-lg text-indigo-950 group-has-[:checked]:line-through group-has-[:checked]:text-emerald-700 transition-colors">
+                        2. Trocar YouTube pelo Kids
+                    </h3>
+                    <p class="text-sm text-slate-600 mt-1 leading-relaxed">
+                        Use apenas o <strong>YouTube Kids</strong> configurado para a faixa etária exata e desative a busca livre.
+                    </p>
+                    <span class="inline-block mt-3 bg-sky-100 text-sky-800 text-xs font-bold px-3 py-1 rounded-full">
+                        Configuração no App YouTube Kids
+                    </span>
+                </div>
+            </label>
+
+            <!-- Item 3 -->
+            <label class="check-card group cursor-pointer bg-white rounded-3xl p-5 flex items-start gap-4 border-2 border-transparent hover:border-sky-300 shadow-sm transition-all duration-200 hover:-translate-y-1 select-none has-[:checked]:bg-emerald-50 has-[:checked]:border-emerald-400">
+                <input type="checkbox" class="parent-check peer mt-1 w-6 h-6 rounded-lg accent-emerald-500 cursor-pointer shrink-0">
+                <div>
+                    <h3 class="font-bold text-lg text-indigo-950 group-has-[:checked]:line-through group-has-[:checked]:text-emerald-700 transition-colors">
+                        3. Bloquear compras com senha
+                    </h3>
+                    <p class="text-sm text-slate-600 mt-1 leading-relaxed">
+                        Exija biometria ou senha para qualquer download ou compra dentro de joguinhos gratuitos.
+                    </p>
+                    <span class="inline-block mt-3 bg-sky-100 text-sky-800 text-xs font-bold px-3 py-1 rounded-full">
+                        Play Store / App Store
+                    </span>
+                </div>
+            </label>
+
+            <!-- Item 4 -->
+            <label class="check-card group cursor-pointer bg-white rounded-3xl p-5 flex items-start gap-4 border-2 border-transparent hover:border-sky-300 shadow-sm transition-all duration-200 hover:-translate-y-1 select-none has-[:checked]:bg-emerald-50 has-[:checked]:border-emerald-400">
+                <input type="checkbox" class="parent-check peer mt-1 w-6 h-6 rounded-lg accent-emerald-500 cursor-pointer shrink-0">
+                <div>
+                    <h3 class="font-bold text-lg text-indigo-950 group-has-[:checked]:line-through group-has-[:checked]:text-emerald-700 transition-colors">
+                        4. Definir limite de tempo
+                    </h3>
+                    <p class="text-sm text-slate-600 mt-1 leading-relaxed">
+                        Programe o bloqueio automático da tela após o tempo combinado (ex: 30 a 60 minutos por dia).
+                    </p>
+                    <span class="inline-block mt-3 bg-sky-100 text-sky-800 text-xs font-bold px-3 py-1 rounded-full">
+                        Bem-estar Digital / Tempo de Uso
+                    </span>
+                </div>
+            </label>
+
+            <!-- Item 5 -->
+            <label class="check-card group cursor-pointer bg-white rounded-3xl p-5 flex items-start gap-4 border-2 border-transparent hover:border-sky-300 shadow-sm transition-all duration-200 hover:-translate-y-1 select-none has-[:checked]:bg-emerald-50 has-[:checked]:border-emerald-400">
+                <input type="checkbox" class="parent-check peer mt-1 w-6 h-6 rounded-lg accent-emerald-500 cursor-pointer shrink-0">
+                <div>
+                    <h3 class="font-bold text-lg text-indigo-950 group-has-[:checked]:line-through group-has-[:checked]:text-emerald-700 transition-colors">
+                        5. Ativar filtro SafeSearch
+                    </h3>
+                    <p class="text-sm text-slate-600 mt-1 leading-relaxed">
+                        Bloqueie imagens e sites adultos nos navegadores caso a criança clique em algum link sem querer.
+                    </p>
+                    <span class="inline-block mt-3 bg-sky-100 text-sky-800 text-xs font-bold px-3 py-1 rounded-full">
+                        Google SafeSearch / Safari
+                    </span>
+                </div>
+            </label>
+
+            <!-- Item 6 -->
+            <label class="check-card group cursor-pointer bg-white rounded-3xl p-5 flex items-start gap-4 border-2 border-transparent hover:border-sky-300 shadow-sm transition-all duration-200 hover:-translate-y-1 select-none has-[:checked]:bg-emerald-50 has-[:checked]:border-emerald-400">
+                <input type="checkbox" class="parent-check peer mt-1 w-6 h-6 rounded-lg accent-emerald-500 cursor-pointer shrink-0">
+                <div>
+                    <h3 class="font-bold text-lg text-indigo-950 group-has-[:checked]:line-through group-has-[:checked]:text-emerald-700 transition-colors">
+                        6. Desativar chats em jogos
+                    </h3>
+                    <p class="text-sm text-slate-600 mt-1 leading-relaxed">
+                        Para crianças até 8 anos, desligue microfones e bate-papos públicos em jogos online.
+                    </p>
+                    <span class="inline-block mt-3 bg-sky-100 text-sky-800 text-xs font-bold px-3 py-1 rounded-full">
+                        Privacidade dentro dos Jogos
+                    </span>
+                </div>
+            </label>
+
+        </div>
+    </div>
+</section>
+
+<!-- Section: Mini-Jogo Interativo "Pode ou Não Pode?" (CSS Puro) -->
+<section class="container" id="jogo-pode-nao-pode">
+    <div class="game-wrapper">
+        <h2>🎮 Desafio: Pode ou Não Pode?</h2>
+        <p class="game-subtitle">Chame seu filho(a) para jogar junto! Leia a situação e cliquem na resposta certa:</p>
+
+        <div class="game-status">
+            <span id="gameStep">Pergunta 1 de 5</span>
+            <span>|</span>
+            <span id="gameScore">⭐ Estrelas: 0</span>
+        </div>
+
+        <!-- Área das Perguntas -->
+        <div class="question-card" id="questionArea">
+            <span class="question-emoji" id="qEmoji">🎁</span>
+            <p class="question-text" id="qText">
+                Apareceu uma janela piscando no joguinho dizendo "Você ganhou um prêmio! Clique aqui".
+            </p>
+
+            <div class="game-buttons">
+                <button type="button" class="btn-choice btn-pode" id="btnPode" onclick="answerGame(true)">
+                    👍 PODE
+                </button>
+                <button type="button" class="btn-choice btn-nao-pode" id="btnNaoPode" onclick="answerGame(false)">
+                    🛑 NÃO PODE
+                </button>
+            </div>
+
+            <div class="feedback-box" id="feedbackBox">
+                <p id="feedbackText"></p>
+                <button type="button" class="btn-next" id="btnNext" onclick="nextQuestion()">
+                    Próximo Desafio ➡️
+                </button>
+            </div>
+        </div>
+
+        <!-- Tela Final -->
+        <div class="question-card victory-screen" id="victoryArea">
+            <span class="question-emoji">🏆</span>
+            <h3 id="victoryTitle">Parabéns, Super Navegante!</h3>
+            <p id="victoryMessage" style="font-size: 1.15rem; margin-bottom: 20px;"></p>
+            <button type="button" class="btn-next" onclick="restartGame()">
+                🔄 Jogar Novamente
+            </button>
+        </div>
+    </div>
+</section>
+
+
+<footer>
+	<p>Projeto Pequenos Navegantes — Conscientização em Cibersegurança Infantil</p>
+	<p>Todos os Direitos Reservados - 2026</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
