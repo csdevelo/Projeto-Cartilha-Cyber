@@ -1,44 +1,70 @@
-### O que foi pensado estrategicamente neste layout:
-1. **Tipografia Infantil Amigável:** Usa a fonte *Fredoka* (arredondada e divertida) nos títulos e *Nunito* (limpa e de fácil leitura) nos textos.
-2. **Alinhamento com Pediatria (0 a 8 anos):** Divide os cuidados em **0-2 anos**, **3-5 anos** e **6-8 anos**, trazendo credibilidade imediata para pais e futuros educadores/escolas.
-3. **Seção Interativa "Missão Super Protetor":** Um bloco colorido criado especificamente para os pais lerem *junto* com as crianças de 4 a 8 anos.
-4. **Ponte para o Futuro:** Já inclui um bloco anunciando a expansão para **escolas e campanhas**, preparando o terreno para parcerias futuras.
+# ⛵ Pequenos Navegantes — Segurança Digital de 0 a 8 anos
 
-### O que foi adicionado:
-* **Ilustração Vetorial (SVG):** Um barquinho com velas amarela e verde-menta, casco coral e bandeirinha no mastro, combinando exatamente com a paleta de cores da página.
-* **Dupla Animação CSS (`sailAcross` + `bobbingWaves`):** O barquinho atravessa toda a largura do cabeçalho suavemente enquanto inclina para frente e para trás, simulando o movimento real das ondas do mar.
-* **Faixa de Água (`sea-track`):** Uma linha azul na base do cabeçalho que cria a linha d'água por onde o barco navega sem atrapalhar a leitura do menu ou dos botões.
+> **Ensinando os pequenos a explorar a internet com segurança, diálogo e alegria!**
 
+O **Pequenos Navegantes** é um projeto educativo e de conscientização sobre **Cibersegurança na Primeira Infância (0 a 8 anos)**. 
+A iniciativa nasce com foco no ambiente doméstico — apoiando pais e responsáveis na criação de hábitos digitais saudáveis — e foi estruturada para expandir-se para 
+**escolas, palestras e campanhas comunitárias**.
 
-***Proximmos passos - acrescentar as "sections":
-🏫 Levando a Segurança Digital para as Escolas
-Este projeto nasce dentro de casa, mas foi pensado para crescer! Em breve, disponibilizaremos cartilhas ilustradas, atividades para sala de aula e palestras para educadores.
+---
 
-Projeto Pequenos Navegantes — Conscientização em Cibersegurança Infantil.
-Apoio e denúncias no Brasil: SaferNet Brasil (canaldeajuda.org.br) e Disque 100.
+## 🎯 Objetivos do Projeto
 
+* **Educação Digital para Pais:** Traduzir configurações técnicas de controle parental em passos simples e práticos.
+* **Conscientização Lúdica para Crianças:** Introduzir noções básicas de privacidade, limites de tempo e pedidos de ajuda sem gerar medo.
+* **Ponte para a Educação Escolar:** Servir como base visual e interativa para futuras cartilhas e atividades pedagógicas.
 
-<FollowUp>
-Como você gostaria de continuar o desenvolvimento? Posso ajudar com:
-* Criação de um **nome oficial e identidade** para o projeto
-* Adição de um **quiz interativo** para pais e crianças testarem o que aprenderam
-* Roteiro para uma **cartilha em PDF** para distribuir nas escolas
+---
 
-O que você gostaria de implementar agora na página? Podemos:
-* Criar um **jogo interativo de "Pode ou Não Pode"** para as crianças clicarem
-* Adicionar uma seção de **Checklist Prático para os Pais** configurarem celulares e tablets
-* Inserir um **formulário de contato** para escolas interessadas em levar o projeto
+## ✨ Funcionalidades da Landing Page
 
-Agora que o código está bem estruturado e modular, como gostaria de seguir? Podemos:
-Criar a Seção para Escolas e Campanhas (com botão/formulário para educadores solicitarem material)Adicionar um Guia de Conversa com frases lúdicas para os pais usarem em casa
+* ⛵ **Cabeçalho Interativo:** Animação vetorial (SVG + CSS) de um barquinho navegando sobre o mar.
+* 🧸 **Guia por Faixa Etária (0 a 8 anos):** Orientações alinhadas às recomendações pediátricas divididas em *0–2 anos*, *3–5 anos* e *6–8 anos*.
+* 🛠️ **Checklist Prático para os Pais:** Lista interativa com barra de progresso em tempo real para configurar celulares e tablets (Family Link, YouTube Kids, SafeSearch, bloqueio de compras e chats).
+* 🦸‍♂️ **Missão Super Protetor Digital:** Regras visuais e lúdicas criadas para leitura em família.
+* 🎮 **Mini-Jogo "Pode ou Não Pode?":** Quiz interativo com situações do cotidiano infantil, feedback educativo imediato e pontuação por estrelas.
 
+---
 
-Detalhes importantes para tudo funcionar perfeitamente:
+## 🛠️ Tecnologias Utilizadas
 
-• scroll-padding-top: 115px: Como o <header> é fixo no topo (sticky), essa linha garante que, ao clicar em qualquer link, a página pare exatamente acima do título da seção sem cortá-lo.
-• ID #escolas: Na seção final onde você fala sobre levar o projeto para as escolas, lembre-se de colocar id="escolas" na <section> para que o último link do menu funcione automaticamente.
+* **HTML5 Semântico** e **SVG** (ilustração vetorial leve)
+* **CSS3** (Animações `@keyframes`, Flexbox, Grid e Design Responsivo)
+* **Tailwind CSS** (Estilização utilitária na seção de Checklist)
+* **JavaScript (Vanilla JS)** (Interatividade da barra de progresso e lógica do mini-jogo)
+* **Google Fonts** (*Fredoka* e *Nunito*)
 
-Quer aproveitar que o link Escolas já está no menu e criar a seção completa de Escolas e Campanhas (com formulário ou botão para educadores solicitarem o projeto)?
+---
 
+## 📂 Estrutura de Arquivos
 
-</FollowUp>
+```text
+pequenos-navegantes/
+├── index.html      # Estrutura principal da landing page
+├── script.js       # Lógica do checklist interativo e do mini-jogo infantil
+└── README.md       # Documentação do projeto
+```
+
+---
+
+## 🚀 Como Executar Localmente
+
+1. Faça o download ou clone este repositório:
+   ```bash
+   git clone https://github.com
+   ```
+2. Abra a pasta do projeto e dê um duplo clique no arquivo **`index.html`** para visualizá-lo diretamente no seu navegador.
+
+---
+
+## 🤝 Canais de Apoio e Proteção Infantil (Brasil)
+
+Este projeto tem caráter exclusivamente preventivo e educativo. Em situações de risco ou violação de direitos de crianças e adolescentes na internet, 
+procure os canais oficiais:
+
+* **SaferNet Brasil (Canal de Ajuda):** [canaldeajuda.org.br](https://canaldeajuda.org.br)
+* **Disque Direitos Humanos: ** Ligue 100**
+
+---
+
+*Desenvolvido com 💛 para ajudar famílias e escolas a navegarem juntas com segurança.*
